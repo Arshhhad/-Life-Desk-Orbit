@@ -1,0 +1,372 @@
+#life-desk-orbit{--od-bg:#0b1120;--od-ink:#f0ece5;--od-muted:#a3afc6;--od-soft:#8090b0;--od-line:#adbbdf1b;--od-ice:#bedcf2;--od-violet:#b7a6e9;--od-stars:.6;font:400 13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--od-ink);background:var(--od-bg);border-radius:22px;isolation:isolate;box-shadow:0 25px 75px #0309162b}
+    #life-desk-orbit *{box-sizing:border-box}
+    #life-desk-orbit [hidden]{display:none!important}
+    #life-desk-orbit h1,#life-desk-orbit h2,#life-desk-orbit h3,#life-desk-orbit p{margin:0}
+    #life-desk-orbit h1,#life-desk-orbit h2,#life-desk-orbit h3{font-weight:400}
+    #life-desk-orbit button,#life-desk-orbit input{font:inherit;color:inherit}
+    #life-desk-orbit button{border:0}
+    #life-desk-orbit .od-serif{font-family:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,serif;font-weight:400;letter-spacing:-.8px}
+    #life-desk-orbit .od-label{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:#a0afcc}
+    #life-desk-orbit .od-shell{display:grid;grid-template-columns:144px minmax(0,1fr)}
+    #life-desk-orbit .od-sidebar{padding:26px 13px 20px;background:linear-gradient(180deg,#11182a,#0d1323 70%);border-radius:22px 0 0 22px;border-right:1px solid #b4c2e312;display:flex;flex-direction:column;gap:35px}
+    #life-desk-orbit .od-brand{display:flex;align-items:center;gap:9px;padding:0 7px}
+    #life-desk-orbit .od-brand-symbol{color:#cedbed;display:grid;place-items:center;width:27px;height:35px}
+    #life-desk-orbit .od-brand-symbol svg{width:26px;height:26px;stroke-width:1.2}
+    #life-desk-orbit .od-brand strong{display:block;font-size:16px;font-weight:500;letter-spacing:-.5px}
+    #life-desk-orbit .od-brand small{font-size:11px;letter-spacing:3px;color:#a0a8c5;display:block;margin-top:2px}
+    #life-desk-orbit .od-nav{position:relative;display:grid;gap:7px}
+    #life-desk-orbit .od-nav-pill{position:absolute;left:0;top:0;width:100%;height:42px;border-radius:10px;background:linear-gradient(105deg,#3d4760,#28324b);box-shadow:inset 0 1px #d7e3ff20,0 4px 14px #0002;pointer-events:none}
+    #life-desk-orbit .od-nav button{position:relative;z-index:1;display:flex;align-items:center;gap:10px;min-height:42px;border-radius:10px;background:transparent;color:#9daac4;text-align:left;padding:10px 11px;font-size:13px;transition:color .2s}
+    #life-desk-orbit .od-nav button[aria-pressed=true]{color:#f0f0ed}
+    #life-desk-orbit .od-nav button:hover{color:#e8edf5}
+    #life-desk-orbit .od-nav svg{width:16px;height:16px;flex-shrink:0}
+    #life-desk-orbit .od-sidebar-bottom{margin-top:auto}
+    #life-desk-orbit .od-focus-link{display:flex;align-items:center;gap:9px;padding:11px 10px;width:100%;background:#1c253a;border-radius:10px;color:#c1cee4;border:1px solid #afbfe018;min-height:44px}
+    #life-desk-orbit .od-focus-link svg{width:16px;height:16px}
+    #life-desk-orbit .od-focus-link span{font-size:12px}
+    #life-desk-orbit .od-side-time{display:block;font-size:11px;color:#a3b5d1;margin-top:3px;font-variant-numeric:tabular-nums}
+    #life-desk-orbit .od-user{display:flex;align-items:center;gap:9px;margin-top:22px;padding:19px 6px 0;border-top:1px solid var(--od-line)}
+    #life-desk-orbit .od-avatar{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:linear-gradient(140deg,#5c6077,#333b54);font-size:12px;color:#e5e0df}
+    #life-desk-orbit .od-user p{font-size:12px}
+    #life-desk-orbit .od-user small{font-size:11px;color:#8fa0bd}
+    #life-desk-orbit .od-main{min-width:0;padding:19px 24px 20px;background:radial-gradient(ellipse at 65% 0,#1d203b70,transparent 47%);border-radius:0 22px 22px 0}
+    #life-desk-orbit .od-chrome{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-right:91px;min-height:24px;color:#9aa9c4;font-size:11px}
+    #life-desk-orbit .od-breadcrumb span{color:#d0d8e7;margin-left:6px}
+    #life-desk-orbit .od-review-badge{display:flex;align-items:center;gap:6px;white-space:nowrap;color:#b0bad0}
+    #life-desk-orbit .od-review-badge:before{content:"";width:4px;height:4px;border-radius:50%;background:#bbc1da}
+    #life-desk-orbit .od-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin:19px 0 22px}
+    #life-desk-orbit .od-heading h1{font-size:26px;line-height:1.15;color:#ece9e2}
+    #life-desk-orbit .od-heading p{font-size:12px;color:#9faac2;margin-top:6px}
+    #life-desk-orbit .od-heading-aside{text-align:right;font-size:11px;color:#8f9eb9;white-space:nowrap}
+    #life-desk-orbit .od-heading-aside strong{display:block;font-size:12px;font-weight:400;color:#c8d1e3;margin-bottom:3px}
+    #life-desk-orbit .od-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:39px;padding:9px 14px;border-radius:9px;background:#26334c;color:#dce5ef;border:1px solid #c3d2ed1c;font-size:13px;transition:background .2s,transform .2s}
+    #life-desk-orbit .od-button:hover{background:#34445e}
+    #life-desk-orbit .od-button:active{transform:translateY(1px)}
+    #life-desk-orbit .od-button svg{width:15px;height:15px}
+    #life-desk-orbit .od-button.od-primary{background:linear-gradient(120deg,#d9e7f1,#aec8df);color:#243346;border:0;box-shadow:inset 0 1px #fff7,0 5px 17px #9db9da13}
+    #life-desk-orbit .od-button.od-primary:hover{background:#dfebf3}
+    #life-desk-orbit .od-button.od-quiet{background:transparent;border:0;color:#bdcbe0;padding-left:0;padding-right:0}
+    #life-desk-orbit .od-today-board{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:18px;align-items:stretch}
+    #life-desk-orbit .od-main-stack{display:flex;flex-direction:column;gap:17px;min-width:0}
+    #life-desk-orbit .od-hero{min-height:340px;position:relative;overflow:hidden;border-radius:18px;background:radial-gradient(ellipse at 100% 17%,#464068 0,#292d4e 25%,#182640 53%,#121c31 80%);border:1px solid #c5c6ed20;box-shadow:inset 0 1px #d6ddfb12,0 14px 30px #02081630;padding:27px 25px 24px;display:flex;flex-direction:column;justify-content:space-between}
+    #life-desk-orbit .od-hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#a9bed35c,transparent)}
+    #life-desk-orbit .od-stars{position:absolute;inset:0;pointer-events:none;opacity:var(--od-stars);background:radial-gradient(circle 1px at 13% 18%,#d3deef 0 60%,transparent 100%),radial-gradient(circle 1px at 36% 9%,#b3c5df 0 60%,transparent 100%),radial-gradient(circle 1.2px at 74% 13%,#e9e0e8 0 50%,transparent 100%),radial-gradient(circle 1px at 88% 67%,#c4d2eb 0 60%,transparent 100%),radial-gradient(circle 1px at 56% 79%,#b2c6e3 0 60%,transparent 100%),radial-gradient(circle 1px at 92% 31%,#e1d1e5 0 60%,transparent 100%),radial-gradient(circle 1px at 42% 46%,#a5c1e3 0 60%,transparent 100%)}
+    #life-desk-orbit .od-hero-copy{position:relative;z-index:2;max-width:300px;pointer-events:none}
+    #life-desk-orbit .od-hero-kicker{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#bbc7df}
+    #life-desk-orbit .od-task-heading{font-size:44px;line-height:1.04;letter-spacing:-1.3px;margin:24px 0 17px!important;color:#f1ede4;text-shadow:0 2px 20px #08112166;max-width:305px}
+    #life-desk-orbit .od-hero-copy p:last-child{font-size:13px;line-height:1.7;color:#b2c1d9;max-width:225px}
+    #life-desk-orbit .od-hero-bottom{position:relative;z-index:3;display:flex;gap:16px;align-items:center;margin-top:23px;flex-wrap:wrap;max-width:280px}
+    #life-desk-orbit .od-hero-bottom>span{font-size:11px;color:#adbed5}
+    #life-desk-orbit .od-scene-home{position:absolute;right:-15px;top:11px;width:51%;height:299px}
+    #life-desk-orbit .od-scene{position:relative;width:100%;height:100%;min-width:0}
+    #life-desk-orbit .od-scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0}
+    #life-desk-orbit .od-planet-fallback{position:absolute;left:18%;top:17%;width:67%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 25% 23%,#d5d3e2 0,#989fc0 11%,#596784 29%,#293953 56%,#111b31 75%,#0a1226 95%);box-shadow:inset -15px -10px 20px #03081d,0 0 18px #a1b7dc24;transform:rotate(-17deg)}
+    #life-desk-orbit .od-planet-fallback:before{content:"";position:absolute;inset:15% -37%;border:9px solid #a7a0ba5c;border-top-color:#cad0d594;border-bottom-color:#716f9170;border-radius:50%;transform:rotate(-13deg) scaleY(.35);box-shadow:0 0 0 2px #cbd1d328,0 0 0 8px #acabc818}
+    #life-desk-orbit .od-planet-fallback:after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(8deg,transparent 0 11px,#dae6f20b 14px,#050a2010 18px,transparent 22px);box-shadow:inset 7px 2px 13px #d7e3fa20}
+    #life-desk-orbit .od-planet-fallback img{display:none}
+    #life-desk-orbit .od-planet-fallback.od-image-fallback{inset:0;width:100%;height:100%;border-radius:0;aspect-ratio:auto;background:none;box-shadow:none;transform:none}
+    #life-desk-orbit .od-planet-fallback.od-image-fallback:before,#life-desk-orbit .od-planet-fallback.od-image-fallback:after{display:none}
+    #life-desk-orbit .od-image-fallback img{display:block;width:100%;height:100%;object-fit:contain}
+    #life-desk-orbit .od-scene-controls{position:absolute;bottom:4px;right:23px;display:flex;align-items:center;gap:6px;z-index:4}
+    #life-desk-orbit .od-scene-controls span{font-size:11px;color:#acb7d0;margin-right:3px}
+    #life-desk-orbit .od-scene-controls button{width:31px;height:31px;border-radius:50%;background:#252c45;color:#bfcee1;border:1px solid #bcc8e12a;display:grid;place-items:center}
+    #life-desk-orbit .od-scene-controls svg{width:13px;height:13px}
+    #life-desk-orbit .od-scene-controls button:disabled{opacity:.35}
+    #life-desk-orbit .od-project-strip{padding:18px 20px 15px;background:#151f33;border:1px solid #b5c6e41b;border-radius:14px}
+    #life-desk-orbit .od-project-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+    #life-desk-orbit .od-project-heading{display:flex;align-items:center;gap:12px}
+    #life-desk-orbit .od-project-mark{display:grid;place-items:center;flex-shrink:0;width:36px;height:38px;background:linear-gradient(150deg,#41415e,#282f49);border-radius:10px;color:#d4cce6}
+    #life-desk-orbit .od-project-mark svg{width:18px;height:18px;stroke-width:1.5}
+    #life-desk-orbit .od-project-top h3{font-size:15px;color:#e5e5e8}
+    #life-desk-orbit .od-project-top p{font-size:11px;color:#a3afc6;margin-top:3px}
+    #life-desk-orbit .od-project-top .od-button{font-size:12px;min-height:29px;padding-top:3px;padding-bottom:3px;white-space:nowrap}
+    #life-desk-orbit .od-project-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:20px}
+    #life-desk-orbit .od-project-steps button{padding:0;background:transparent;text-align:left;color:#a5b2ca;font-size:11px;min-width:0}
+    #life-desk-orbit .od-project-steps button:before{content:"";display:block;height:3px;background:#7f94b837;border-radius:3px;margin-bottom:7px;transition:background .3s}
+    #life-desk-orbit .od-project-steps button.od-step-complete:before{background:#bdcfe2}
+    #life-desk-orbit .od-project-steps button.od-step-current{color:#d4deec}
+    #life-desk-orbit .od-project-steps button.od-step-current:before{background:#8997bf}
+    #life-desk-orbit .od-play-panel{position:relative;display:flex;align-items:center;justify-content:space-between;gap:13px;padding:17px 20px;border-radius:14px;min-height:89px;background:linear-gradient(115deg,#25243d,#1c2035 63%,#273148);border:1px solid #c8c2e51a}
+    #life-desk-orbit .od-play-panel h3{font-size:16px;color:#e6e0e8;letter-spacing:-.3px}
+    #life-desk-orbit .od-play-panel p{font-size:11px;color:#b4aec7;margin-top:5px}
+    #life-desk-orbit .od-play-panel .od-button{padding:0;min-height:30px}
+    #life-desk-orbit .od-play-panel svg.od-game-icon{width:39px;height:39px;color:#a6a1bd;stroke-width:1}
+    #life-desk-orbit .od-day-rail{padding:21px 18px 18px;background:linear-gradient(180deg,#1a2438,#131c2d 70%);border-radius:18px;border:1px solid #c0cde41c;min-width:0;display:flex;flex-direction:column}
+    #life-desk-orbit .od-rail-head{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:18px}
+    #life-desk-orbit .od-rail-head h2{font-size:18px;letter-spacing:-.4px}
+    #life-desk-orbit .od-rail-head p{font-size:11px;color:#a2b0c8;margin-top:4px}
+    #life-desk-orbit .od-progress{width:51px;height:51px;position:relative;flex-shrink:0}
+    #life-desk-orbit .od-progress-svg{width:51px;height:51px;display:block;transform:rotate(-90deg)}
+    #life-desk-orbit .od-progress-svg circle{fill:none;stroke-width:3.5}
+    #life-desk-orbit .od-progress-svg .od-progress-track{stroke:#7588a52b}
+    #life-desk-orbit .od-progress-svg .od-progress-meter{stroke:#c0d6e8;stroke-linecap:round;transition:stroke-dashoffset .5s cubic-bezier(.22,1,.36,1)}
+    #life-desk-orbit .od-progress-count{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;font-variant-numeric:tabular-nums;color:#dbe4ed}
+    #life-desk-orbit .od-timeline{list-style:none;padding:0;margin:0}
+    #life-desk-orbit .od-timeline li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;position:relative;min-height:51px}
+    #life-desk-orbit .od-timeline li>time{font-size:11px;color:#9dacbf;padding-top:8px;font-variant-numeric:tabular-nums}
+    #life-desk-orbit .od-event{padding:7px 0 11px 13px;border-left:1px solid #9caec52a;position:relative;display:flex;align-items:flex-start;gap:7px}
+    #life-desk-orbit .od-event:before{content:"";position:absolute;left:-3px;top:13px;width:5px;height:5px;border-radius:50%;background:#6b7d9d}
+    #life-desk-orbit .od-event.od-selected{border-left-color:#a8c3e5}
+    #life-desk-orbit .od-event.od-selected:before{background:#caddeb;box-shadow:0 0 0 4px #b4cce414}
+    #life-desk-orbit .od-event>div{min-width:0;flex:1}
+    #life-desk-orbit .od-event-title{background:transparent;padding:0;text-align:left;font-size:12px;line-height:1.4;color:#dfe5ee}
+    #life-desk-orbit .od-event p{font-size:11px;color:#a2b0c5;line-height:1.5;margin-top:3px}
+    #life-desk-orbit .od-event .od-static-title{font-size:12px;color:#c9d3e3}
+    #life-desk-orbit .od-check{width:21px;height:21px;min-width:21px;margin-top:0;border-radius:6px;display:grid;place-items:center;background:#1d2a42;border:1px solid #93aac64a;color:#24354a;padding:0;transition:background .25s,border-color .25s}
+    #life-desk-orbit .od-check[aria-pressed=true]{background:#b9d0df;border-color:#b9d0df}
+    #life-desk-orbit .od-check svg{width:13px;height:13px}
+    #life-desk-orbit .od-event.od-done .od-event-title{text-decoration:line-through;color:#aebed0}
+    #life-desk-orbit .od-rest-note{margin-top:auto;padding-top:15px;border-top:1px solid var(--od-line);display:flex;align-items:center;gap:10px;font-size:11px;color:#a5b4cb}
+    #life-desk-orbit .od-rest-note svg{width:17px;height:17px;color:#c4c9dc}
+    #life-desk-orbit .od-rest-note strong{color:#d5dbe5;font-weight:400}
+    #life-desk-orbit .od-footer{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:18px;font-size:11px;color:#8e9db8}
+    #life-desk-orbit .od-footer button{background:transparent;color:#aebbd0;padding:4px 0;font-size:11px;min-height:28px;display:flex;align-items:center;gap:6px}
+    #life-desk-orbit .od-footer svg{width:13px;height:13px}
+    #life-desk-orbit .od-live{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    #life-desk-orbit .od-detail{padding:20px 22px;margin-bottom:19px;border-radius:14px;background:#26324b;border:1px solid #b7c9e233}
+    #life-desk-orbit .od-detail-head{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}
+    #life-desk-orbit .od-detail h2{font-size:25px;line-height:1.2;margin-top:7px}
+    #life-desk-orbit .od-detail p{font-size:13px;line-height:1.75;color:#bac9dd;margin-top:12px;max-width:650px}
+    #life-desk-orbit .od-detail-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:17px}
+    #life-desk-orbit .od-detail-actions span{font-size:12px;color:#bac6db}
+    #life-desk-orbit .od-close{display:grid;place-items:center;min-width:31px;width:31px;height:31px;border-radius:8px;background:#394761;color:#d6e0ed}
+    #life-desk-orbit .od-close svg{width:15px;height:15px}
+    #life-desk-orbit .od-view-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:19px;flex-wrap:wrap}
+    #life-desk-orbit .od-tabs{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+    #life-desk-orbit .od-tabs button{font-size:12px;padding:8px 12px;border-radius:8px;background:#202b42;color:#aebcd1;min-height:35px}
+    #life-desk-orbit .od-tabs button[aria-pressed=true]{background:#47546d;color:#eff0ef}
+    #life-desk-orbit .od-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+    #life-desk-orbit .od-week-day{padding:13px 9px;background:#172238;border:1px solid #a9bdd619;border-radius:12px;transition:background .25s,border-color .25s}
+    #life-desk-orbit .od-week-day.od-chosen{background:#28384f;border-color:#b9cad953}
+    #life-desk-orbit .od-week-day>button{width:100%;text-align:left;background:transparent;color:#d9e1ea;padding:0 0 13px}
+    #life-desk-orbit .od-week-day>button strong{display:block;font-size:16px;font-weight:400;margin-top:4px}
+    #life-desk-orbit .od-week-day>button span{font-size:11px;color:#a6b9ce}
+    #life-desk-orbit .od-week-block{padding:9px 8px;border-radius:5px;background:#263852;border-left:2px solid #a5bdd8;margin-top:9px;min-height:75px}
+    #life-desk-orbit .od-week-block time{font-size:11px;color:#acc0d5;display:block}
+    #life-desk-orbit .od-week-block p{font-size:12px;line-height:1.5;color:#e0e6ec;margin-top:4px;overflow-wrap:anywhere}
+    #life-desk-orbit .od-week-block.od-walk-block{background:#253c40;border-left-color:#a2c2bb}
+    #life-desk-orbit .od-week-block.od-work-block{background:#222d42;border-left-color:#8d9ab1;min-height:110px}
+    #life-desk-orbit .od-week-block.od-play-block{background:#352f47;border-left-color:#b5a7c8}
+    #life-desk-orbit .od-week-note{margin-top:19px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 24px;background:linear-gradient(120deg,#2a304c,#1b2941);border-radius:14px}
+    #life-desk-orbit .od-week-note h2{font-size:25px;margin-top:5px}
+    #life-desk-orbit .od-week-note p{font-size:13px;color:#b7c3d7;margin-top:7px}
+    #life-desk-orbit .od-project-feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-radius:17px;border:1px solid #c6cee21d;background:linear-gradient(120deg,#28334f,#1a253b);overflow:hidden}
+    #life-desk-orbit .od-project-description{padding:28px}
+    #life-desk-orbit .od-project-description h2{font-size:34px;line-height:1.1;margin:15px 0}
+    #life-desk-orbit .od-project-description p{font-size:13px;line-height:1.7;color:#b9c6db;max-width:330px}
+    #life-desk-orbit .od-project-output{padding:28px;display:flex;flex-direction:column;justify-content:center;background:#161f336e;border-left:1px solid var(--od-line)}
+    #life-desk-orbit .od-project-output h3{font-size:23px;line-height:1.2;margin-top:13px;color:#e1e1e9}
+    #life-desk-orbit .od-project-output p{font-size:12px;color:#b3bdd2;margin-top:13px}
+    #life-desk-orbit .od-step-list{margin-top:20px;border-top:1px solid var(--od-line)}
+    #life-desk-orbit .od-step-row{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:15px;align-items:center;padding:19px 10px;border-bottom:1px solid var(--od-line)}
+    #life-desk-orbit .od-step-row>span{font-size:12px;color:#8e9fbb;font-variant-numeric:tabular-nums}
+    #life-desk-orbit .od-step-row h3{font-size:14px;color:#dee4ed}
+    #life-desk-orbit .od-step-row p{font-size:12px;color:#a1b1c9;margin-top:5px}
+    #life-desk-orbit .od-step-row.od-ready{background:linear-gradient(90deg,#b2cde209,transparent)}
+    #life-desk-orbit .od-growth{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+    #life-desk-orbit .od-growth-goal{padding:27px;border-radius:16px;background:linear-gradient(150deg,#363344,#202b41);border:1px solid #ddc8df20}
+    #life-desk-orbit .od-growth-goal h2{font-size:31px;margin:13px 0 10px;line-height:1.15}
+    #life-desk-orbit .od-growth-goal>p{font-size:13px;color:#c1bdd1;line-height:1.7}
+    #life-desk-orbit .od-goal-amount{font-size:28px;color:#e4d8da;margin-top:25px;overflow-wrap:anywhere}
+    #life-desk-orbit .od-goal-chart{width:100%;height:34px;display:block;margin:10px 0}
+    #life-desk-orbit .od-goal-chart [data-orbit-goal-fill]{transition:width .55s cubic-bezier(.22,1,.36,1)}
+    #life-desk-orbit .od-goal-form{display:flex;align-items:flex-end;gap:9px;flex-wrap:wrap;margin-top:19px}
+    #life-desk-orbit .od-field{display:flex;flex-direction:column;gap:5px;flex:1;min-width:105px}
+    #life-desk-orbit .od-field label{font-size:11px;color:#b8c4d8}
+    #life-desk-orbit .od-field input{font-size:13px;background:#142036;border:1px solid #adbed42c;border-radius:8px;padding:9px 10px;width:100%;min-width:0;color:#e6ebf2}
+    #life-desk-orbit .od-career{padding:28px;border-radius:16px;background:radial-gradient(ellipse at 100% 0,#3b3653,#1b2941 70%);border:1px solid #c5bee41d}
+    #life-desk-orbit .od-career h2{font-size:30px;line-height:1.12;margin:17px 0}
+    #life-desk-orbit .od-career p{font-size:13px;line-height:1.8;color:#bac7db;margin-top:11px}
+    #life-desk-orbit .od-career .od-button{margin-top:25px}
+    #life-desk-orbit .od-income{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:26px;margin-top:18px;background:#1b263c;border-radius:15px;border:1px solid var(--od-line)}
+    #life-desk-orbit .od-income h2{font-size:27px;margin:10px 0}
+    #life-desk-orbit .od-income p{font-size:13px;line-height:1.7;color:#afbed4;max-width:470px}
+    #life-desk-orbit .od-capture{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+    #life-desk-orbit .od-capture input{background:#1d2940;border:1px solid #acbedc2e;color:#e3eaf1;min-width:0;flex:1;padding:13px 15px;border-radius:10px;font-size:13px}
+    #life-desk-orbit .od-ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    #life-desk-orbit .od-idea{padding:25px;border-radius:15px;border:1px solid #b8c6e31a;background:linear-gradient(135deg,#242e49,#18243b);min-height:215px}
+    #life-desk-orbit .od-idea:nth-child(2n){background:linear-gradient(135deg,#323049,#1c2941)}
+    #life-desk-orbit .od-idea>svg{width:20px;height:20px;color:#bcb7d5}
+    #life-desk-orbit .od-idea h2{font-size:27px;line-height:1.2;margin:20px 0 11px;overflow-wrap:anywhere}
+    #life-desk-orbit .od-idea p{font-size:13px;line-height:1.7;color:#b7c5d9;overflow-wrap:anywhere}
+    #life-desk-orbit .od-idea .od-button{margin-top:17px}
+    #life-desk-orbit .od-focus-room{position:relative;overflow:hidden;min-height:610px;border-radius:19px;background:radial-gradient(ellipse at 95% 55%,#413652 0,#222d48 31%,#121e35 62%,#111a2e 90%);border:1px solid #bdc9e026;padding:25px 28px}
+    #life-desk-orbit .od-focus-room:after{content:"";position:absolute;bottom:-125px;left:-20%;width:140%;height:210px;border-radius:50%;border-top:1px solid #b3c6dd28;background:radial-gradient(ellipse at 50% 0,#5d7c9a18,transparent 68%);pointer-events:none}
+    #life-desk-orbit .od-focus-top{position:relative;z-index:2;display:flex;justify-content:space-between;gap:14px;align-items:center}
+    #life-desk-orbit .od-focus-layout{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;min-height:470px}
+    #life-desk-orbit .od-focus-content{text-align:center;padding:32px 0 13px;position:relative;z-index:2}
+    #life-desk-orbit .od-focus-title-slot{margin-top:17px}
+    #life-desk-orbit .od-focus-title-slot .od-task-heading{font-size:29px;line-height:1.22;letter-spacing:-.6px;margin:0 auto!important;text-shadow:none;max-width:360px}
+    #life-desk-orbit .od-focus-title-slot .od-task-heading br{display:none}
+    #life-desk-orbit .od-focus-clock{font-size:98px;line-height:1.06;letter-spacing:-4px;color:#e7e8e6;font-variant-numeric:tabular-nums;margin:24px 0 22px}
+    #life-desk-orbit .od-focus-presets{display:flex;justify-content:center;gap:7px;margin:0 0 23px}
+    #life-desk-orbit .od-focus-presets button{font-size:12px;padding:6px 12px;border-radius:20px;background:#2a3650;color:#aebfd5;border:1px solid #c2cfe318;min-height:31px}
+    #life-desk-orbit .od-focus-presets button[aria-pressed=true]{background:#5b6580;color:#f0efec;border-color:#d4d6e832}
+    #life-desk-orbit .od-focus-actions{display:flex;justify-content:center;gap:10px}
+    #life-desk-orbit .od-focus-actions .od-button{min-width:86px}
+    #life-desk-orbit .od-focus-note{font-size:12px;color:#aebfd6;line-height:1.7;margin:19px auto 0!important;max-width:320px;min-height:41px}
+    #life-desk-orbit .od-focus-complete{margin-top:16px}
+    #life-desk-orbit .od-focus-scene-slot{width:100%;height:350px;position:relative}
+    #life-desk-orbit .od-focus-scene-slot .od-scene-controls{right:20%;bottom:17px}
+    #life-desk-orbit .od-preview-checks{margin-top:19px;padding:22px;border:1px solid #9eb3d23b;background:#1d2a42;border-radius:13px}
+    #life-desk-orbit .od-checks-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+    #life-desk-orbit .od-checks-head h2{font-size:18px}
+    #life-desk-orbit .od-checks-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-bottom:18px}
+    #life-desk-orbit .od-checks-grid p{font-size:11px;color:#a6b6ce}
+    #life-desk-orbit .od-checks-grid strong{display:block;font-size:13px;font-weight:400;color:#e3e9ef;margin-top:4px}
+    #life-desk-orbit .od-preview-checks>p{font-size:12px;color:#b8c7dc;line-height:1.7;margin-top:13px}
+    #life-desk-orbit .od-motion-result{color:#d4e1ef!important}
+    #life-desk-orbit[data-orbit-motion=Still] button,#life-desk-orbit[data-orbit-motion=Still] button:before,#life-desk-orbit[data-orbit-motion=Still] button:after{transition:none!important}
+    #life-desk-orbit[data-orbit-motion=Still] .od-progress-meter,#life-desk-orbit[data-orbit-motion=Still] [data-orbit-goal-fill]{transition:none!important}
+    @media(max-width:850px){
+      #life-desk-orbit .od-shell{grid-template-columns:58px minmax(0,1fr)}
+      #life-desk-orbit .od-sidebar{padding:23px 8px 20px}
+      #life-desk-orbit .od-brand{padding:0;justify-content:center}
+      #life-desk-orbit .od-brand>div,#life-desk-orbit .od-nav button span,#life-desk-orbit .od-user>div,#life-desk-orbit .od-focus-link>div{display:none}
+      #life-desk-orbit .od-nav button{justify-content:center;padding:11px}
+      #life-desk-orbit .od-focus-link{justify-content:center;padding:11px}
+      #life-desk-orbit .od-user{padding:18px 0 0;justify-content:center}
+      #life-desk-orbit .od-main{padding:18px 17px 19px}
+      #life-desk-orbit .od-heading-aside{display:none}
+      #life-desk-orbit .od-heading h1{font-size:25px}
+      #life-desk-orbit .od-today-board{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px}
+      #life-desk-orbit .od-hero{padding:24px 21px;min-height:337px}
+      #life-desk-orbit .od-task-heading{font-size:38px;max-width:260px}
+      #life-desk-orbit .od-hero-copy{max-width:260px}
+      #life-desk-orbit .od-hero-copy p:last-child{max-width:205px}
+      #life-desk-orbit .od-scene-home{right:-18px;width:51%;height:267px;top:31px}
+      #life-desk-orbit .od-scene-controls{right:19px;bottom:0}
+      #life-desk-orbit .od-scene-controls span{display:none}
+      #life-desk-orbit .od-hero-bottom{gap:12px;max-width:230px}
+      #life-desk-orbit .od-day-rail{padding:19px 13px}
+      #life-desk-orbit .od-timeline li{grid-template-columns:33px minmax(0,1fr);gap:6px;min-height:53px}
+      #life-desk-orbit .od-event{padding-left:10px;gap:5px}
+      #life-desk-orbit .od-project-strip{padding:17px 15px}
+      #life-desk-orbit .od-project-top{flex-wrap:wrap;gap:6px}
+      #life-desk-orbit .od-project-mark{width:31px;height:35px}
+      #life-desk-orbit .od-project-heading{gap:9px}
+      #life-desk-orbit .od-project-top h3{font-size:14px}
+      #life-desk-orbit .od-project-top .od-button{padding-left:40px}
+      #life-desk-orbit .od-project-steps{margin-top:13px;gap:6px}
+      #life-desk-orbit .od-play-panel{padding:16px}
+      #life-desk-orbit .od-play-panel h3{font-size:15px}
+      #life-desk-orbit .od-play-panel .od-game-icon{width:29px;height:29px}
+      #life-desk-orbit .od-week{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+      #life-desk-orbit .od-week-block.od-work-block{min-height:75px}
+      #life-desk-orbit .od-project-description,#life-desk-orbit .od-project-output{padding:24px}
+      #life-desk-orbit .od-focus-room{padding:24px 20px;min-height:620px}
+      #life-desk-orbit .od-focus-layout{grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr)}
+      #life-desk-orbit .od-focus-clock{font-size:84px}
+      #life-desk-orbit .od-focus-title-slot .od-task-heading{font-size:26px}
+      #life-desk-orbit .od-focus-scene-slot{height:285px}
+      #life-desk-orbit .od-growth{gap:14px}
+      #life-desk-orbit .od-growth-goal,#life-desk-orbit .od-career{padding:23px}
+    }
+    @media(max-width:620px){
+      #life-desk-orbit .od-today-board{grid-template-columns:1fr}
+      #life-desk-orbit .od-main-stack{gap:13px}
+      #life-desk-orbit .od-hero{min-height:340px}
+      #life-desk-orbit .od-task-heading{font-size:41px;max-width:290px}
+      #life-desk-orbit .od-scene-home{width:48%;height:280px;right:-12px;top:19px}
+      #life-desk-orbit .od-day-rail{padding:21px}
+      #life-desk-orbit .od-timeline li{grid-template-columns:44px minmax(0,1fr);gap:13px;min-height:51px}
+      #life-desk-orbit .od-event{padding-left:16px}
+      #life-desk-orbit .od-check{margin-left:auto}
+      #life-desk-orbit .od-event-title{font-size:13px}
+      #life-desk-orbit .od-project-top{flex-wrap:nowrap}
+      #life-desk-orbit .od-project-top .od-button{padding-left:0}
+      #life-desk-orbit .od-project-feature{grid-template-columns:1fr}
+      #life-desk-orbit .od-project-output{border-left:0;border-top:1px solid var(--od-line)}
+      #life-desk-orbit .od-growth{grid-template-columns:1fr}
+      #life-desk-orbit .od-income{align-items:flex-start;flex-direction:column;gap:20px}
+      #life-desk-orbit .od-focus-layout{grid-template-columns:1fr;min-height:0}
+      #life-desk-orbit .od-focus-content{padding-top:32px}
+      #life-desk-orbit .od-focus-clock{font-size:92px}
+      #life-desk-orbit .od-focus-scene-slot{max-width:280px;height:200px;margin:0 auto}
+      #life-desk-orbit .od-focus-scene-slot .od-scene-controls{right:20px;bottom:0}
+      #life-desk-orbit .od-focus-scene-slot .od-planet-fallback:not(.od-image-fallback){width:43%;left:29%;top:12%}
+      #life-desk-orbit .od-week-note{align-items:flex-start;flex-direction:column}
+      #life-desk-orbit .od-ideas{grid-template-columns:1fr}
+    }
+    @media(max-width:420px){
+      #life-desk-orbit .od-shell{grid-template-columns:1fr}
+      #life-desk-orbit .od-sidebar{padding:18px 15px 10px;border-right:0;border-bottom:1px solid var(--od-line);border-radius:22px 22px 0 0;gap:19px}
+      #life-desk-orbit .od-brand{justify-content:flex-start;padding-right:90px;gap:7px}
+      #life-desk-orbit .od-brand>div{display:block}
+      #life-desk-orbit .od-brand small{display:inline;margin-left:8px;letter-spacing:2px}
+      #life-desk-orbit .od-brand strong{display:inline}
+      #life-desk-orbit .od-nav{display:flex;justify-content:space-between;gap:4px}
+      #life-desk-orbit .od-nav button{font-size:11px;flex-direction:column;gap:5px;padding:7px 8px;min-height:51px}
+      #life-desk-orbit .od-nav button span{display:block}
+      #life-desk-orbit .od-sidebar-bottom{display:none}
+      #life-desk-orbit .od-main{padding:16px 13px 19px;border-radius:0 0 22px 22px}
+      #life-desk-orbit .od-chrome{padding-right:0;gap:7px;flex-wrap:wrap}
+      #life-desk-orbit .od-heading{margin-top:18px;margin-bottom:20px}
+      #life-desk-orbit .od-heading h1{font-size:25px}
+      #life-desk-orbit .od-heading p{font-size:12px}
+      #life-desk-orbit .od-hero{padding:24px 21px;min-height:450px;justify-content:flex-start}
+      #life-desk-orbit .od-hero-copy{max-width:none}
+      #life-desk-orbit .od-task-heading{font-size:38px;max-width:270px;margin-top:20px!important;margin-bottom:14px!important}
+      #life-desk-orbit .od-hero-copy p:last-child{font-size:13px;max-width:240px}
+      #life-desk-orbit .od-hero-bottom{margin-top:20px;max-width:none;position:relative}
+      #life-desk-orbit .od-scene-home{top:auto;bottom:0;right:3px;width:61%;height:185px}
+      #life-desk-orbit .od-scene-controls{bottom:8px;right:16px}
+      #life-desk-orbit .od-scene-home .od-planet-fallback:not(.od-image-fallback){width:58%;left:25%;top:8%}
+      #life-desk-orbit .od-project-top .od-button{font-size:11px}
+      #life-desk-orbit .od-project-top h3{font-size:13px}
+      #life-desk-orbit .od-project-mark{display:none}
+      #life-desk-orbit .od-project-steps{gap:5px}
+      #life-desk-orbit .od-play-panel{gap:10px;padding:17px}
+      #life-desk-orbit .od-play-panel h3{font-size:16px}
+      #life-desk-orbit .od-play-panel .od-game-icon{display:none}
+      #life-desk-orbit .od-day-rail{padding:21px 18px}
+      #life-desk-orbit .od-week{grid-template-columns:1fr}
+      #life-desk-orbit .od-week-day{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:15px}
+      #life-desk-orbit .od-week-day>button{grid-column:1/-1;display:flex;gap:12px;align-items:center;padding-bottom:4px}
+      #life-desk-orbit .od-week-day>button strong{margin:0}
+      #life-desk-orbit .od-week-block{margin-top:0;min-height:71px}
+      #life-desk-orbit .od-step-row{grid-template-columns:23px minmax(0,1fr);gap:10px;padding-left:2px;padding-right:2px}
+      #life-desk-orbit .od-step-row .od-button{grid-column:2;justify-self:start}
+      #life-desk-orbit .od-project-description,#life-desk-orbit .od-project-output{padding:23px}
+      #life-desk-orbit .od-project-description h2{font-size:31px}
+      #life-desk-orbit .od-capture{gap:7px}
+      #life-desk-orbit .od-capture input{padding:12px 10px}
+      #life-desk-orbit .od-capture .od-button{padding-left:10px;padding-right:10px;font-size:12px}
+      #life-desk-orbit .od-focus-room{padding:20px 15px;min-height:680px}
+      #life-desk-orbit .od-focus-top{align-items:flex-start;flex-wrap:wrap}
+      #life-desk-orbit .od-focus-top>.od-label{font-size:11px}
+      #life-desk-orbit .od-focus-title-slot .od-task-heading{font-size:27px}
+      #life-desk-orbit .od-focus-clock{font-size:83px;letter-spacing:-3px}
+      #life-desk-orbit .od-focus-note{font-size:12px}
+      #life-desk-orbit .od-focus-complete{margin-top:8px}
+      #life-desk-orbit .od-footer{align-items:flex-start;gap:10px}
+      #life-desk-orbit .od-footer>span{max-width:170px}
+      #life-desk-orbit .od-checks-grid{grid-template-columns:1fr;gap:13px}
+      #life-desk-orbit .od-preview-checks{padding:19px}
+      #life-desk-orbit .od-detail{padding:19px}
+    }
+    @media(pointer:coarse){#life-desk-orbit button{min-height:44px}#life-desk-orbit .od-check{width:44px;min-width:44px;height:44px}#life-desk-orbit .od-scene-controls button{width:44px;height:44px}#life-desk-orbit input{font-size:16px}}
+    @media(prefers-reduced-motion:reduce){#life-desk-orbit *,#life-desk-orbit *:before,#life-desk-orbit *:after{transition:none!important}}
+
+/* Standalone page layout and native browser controls. */
+:root{color-scheme:dark;background:#070d19}
+html{margin:0}
+body{margin:0;padding:28px 20px;background:radial-gradient(ellipse at 50% 0,#1d243c,#070d19 68%);color:#f0ece5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#life-desk-orbit{max-width:1280px;margin:0 auto}
+#life-desk-orbit button:not(:disabled){cursor:pointer}
+#life-desk-orbit button:disabled{cursor:default}
+#life-desk-orbit .od-chrome{padding-right:0}
+#life-desk-orbit .od-nav button:focus-visible,#life-desk-orbit button:focus-visible,#life-desk-orbit input:focus-visible{outline:2px solid #c9ddec;outline-offset:3px}
+#life-desk-orbit i[data-lucide]{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;font-style:normal;line-height:1}
+#life-desk-orbit i[data-lucide]:before{content:"·"}
+#life-desk-orbit i[data-lucide="x"]:before{content:"×"}
+#life-desk-orbit i[data-lucide="arrow-up-right"]:before{content:"↗"}
+#life-desk-orbit i[data-lucide="arrow-left"]:before{content:"←"}
+#life-desk-orbit i[data-lucide="arrow-right"]:before{content:"→"}
+#life-desk-orbit i[data-lucide="rotate-ccw"]:before{content:"↶"}
+#life-desk-orbit i[data-lucide="rotate-cw"]:before{content:"↷"}
+#life-desk-orbit i[data-lucide="check"]:before{content:"✓"}
+.orbit-noscript{max-width:1280px;margin:12px auto 0;padding:16px 20px;background:#29374e;border-radius:12px;color:#e4ebf4;font-size:14px;line-height:1.6}
+@media(max-width:850px){body{padding:16px 12px}}
+@media(max-width:420px){body{padding:0}#life-desk-orbit{border-radius:0}#life-desk-orbit .od-sidebar{border-radius:0}#life-desk-orbit .od-main{border-radius:0}#life-desk-orbit .od-brand{padding-right:0}}
+

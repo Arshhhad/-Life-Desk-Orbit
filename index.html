@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1120">
+  <meta name="description" content="Life Desk Orbit: an interactive planning prototype with projects, a daily timeline, focus sessions and a dimensional planet.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Life Desk · Orbit</title>
+  <link rel="icon" type="image/png" href="./assets/planet-fallback.png">
+  <link rel="stylesheet" href="./assets/orbit.css">
+  <script defer src="./assets/vendor/lucide-1.8.0.js"></script>
+  <script defer src="./assets/planet.js"></script>
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+<div id="life-desk-orbit" aria-label="Life Desk Orbit design review">
+  
+  <div class="od-shell">
+    <aside class="od-sidebar">
+      <div class="od-brand"><span class="od-brand-symbol"><i data-lucide="orbit" aria-hidden="true"></i></span><div><strong>Life Desk</strong><small>ORBIT</small></div></div>
+      <nav class="od-nav" aria-label="Workspace navigation"><div class="od-nav-pill" data-orbit-nav-pill aria-hidden="true"></div>
+        <button class="cursor-interaction" type="button" data-orbit-nav="today" aria-label="Today" aria-pressed="true"><i data-lucide="layout-dashboard" aria-hidden="true"></i><span>Today</span></button>
+        <button class="cursor-interaction" type="button" data-orbit-nav="week" aria-label="Week" aria-pressed="false"><i data-lucide="calendar-days" aria-hidden="true"></i><span>Week</span></button>
+        <button class="cursor-interaction" type="button" data-orbit-nav="projects" aria-label="Projects" aria-pressed="false"><i data-lucide="layers-2" aria-hidden="true"></i><span>Projects</span></button>
+        <button class="cursor-interaction" type="button" data-orbit-nav="growth" aria-label="Growth" aria-pressed="false"><i data-lucide="trending-up" aria-hidden="true"></i><span>Growth</span></button>
+        <button class="cursor-interaction" type="button" data-orbit-nav="ideas" aria-label="Ideas" aria-pressed="false"><i data-lucide="lightbulb" aria-hidden="true"></i><span>Ideas</span></button>
+      </nav>
+      <div class="od-sidebar-bottom"><button class="od-focus-link" type="button" data-orbit-nav="focus" aria-label="Open focus room"><i data-lucide="scan" aria-hidden="true"></i><div><span>Focus room</span><small class="od-side-time" data-orbit-side-time>One thing at a time</small></div></button><div class="od-user"><span class="od-avatar">O</span><div><p>You</p><small>Your personal space</small></div></div></div>
+    </aside>
+    <main class="od-main">
+      <div class="od-chrome"><p class="od-breadcrumb">Your workspace<span data-orbit-path>/ Today</span></p><span class="od-review-badge">Design review · example day</span></div>
+      <header class="od-heading" data-orbit-heading-wrap><div><h1 class="od-serif" data-orbit-heading>Your day, with a little space.</h1><p data-orbit-subheading>Space for your ideas. Time for your life.</p></div><div class="od-heading-aside"><strong>THURSDAY</strong>A possible workday</div></header>
+      <p class="od-live" data-orbit-status role="status" aria-live="polite"></p>
+      <section class="od-detail" data-orbit-detail aria-label="Activity details" hidden></section>
+      <section data-orbit-view="today" aria-label="Today overview">
+        <div class="od-today-board">
+          <div class="od-main-stack">
+            <section class="od-hero" aria-label="Your next focus"><div class="od-stars" aria-hidden="true"></div>
+              <div class="od-hero-copy"><p class="od-hero-kicker">NEXT UP / HINGLISH REEL LAB</p><div data-orbit-title-home><h2 class="od-serif od-task-heading" data-orbit-shared-title>Your first<br> Hinglish script.</h2></div><p>Give one idea your own voice.<br>A short script, ready to try aloud.</p></div>
+              <div class="od-hero-bottom"><button class="od-button od-primary" type="button" data-orbit-start-focus><i data-lucide="play" aria-hidden="true"></i>Start focus</button><span>25 minutes, just for this.</span></div>
+              <div class="od-scene-home" data-orbit-scene-home><div class="od-scene" data-orbit-scene><div class="od-planet-fallback" data-orbit-fallback aria-hidden="true"><img data-orbit-fallback-image alt="" width="512" height="512" src="./assets/planet-fallback.png"></div><canvas data-orbit-canvas role="img" aria-label="A decorative dimensional ringed planet"></canvas><div class="od-scene-controls"><span data-orbit-angle-label>View angle</span><button class="cursor-interaction" type="button" data-orbit-rotate="-0.35" aria-label="Rotate planet left"><i data-lucide="rotate-ccw" aria-hidden="true"></i></button><button class="cursor-interaction" type="button" data-orbit-rotate="0.35" aria-label="Rotate planet right"><i data-lucide="rotate-cw" aria-hidden="true"></i></button></div></div></div>
+            </section>
+            <section class="od-project-strip" aria-label="Active project">
+              <div class="od-project-top"><div class="od-project-heading"><span class="od-project-mark"><i data-lucide="clapperboard" aria-hidden="true"></i></span><div><h3>Hinglish Reel Lab</h3><p><span data-orbit-project-count>0</span> of 5 steps complete</p></div></div><button class="od-button od-quiet" type="button" data-orbit-project="reels">Open project<i data-lucide="arrow-up-right" aria-hidden="true"></i></button></div>
+              <div class="od-project-steps" aria-label="Project milestones"><button class="od-step-current" type="button" data-orbit-open="script">Script</button><button class="cursor-interaction" type="button" data-orbit-open="voice">Voice</button><button class="cursor-interaction" type="button" data-orbit-open="audio">Audio</button><button class="cursor-interaction" type="button" data-orbit-open="edit">Edit</button><button class="cursor-interaction" type="button" data-orbit-open="review">Review</button></div>
+            </section>
+            <section class="od-play-panel"><div><h3 class="od-serif">Later, switch worlds.</h3><p>00:50, after work · 60 minutes of gaming</p></div><i class="od-game-icon" data-lucide="gamepad-2" aria-hidden="true"></i><button class="od-button od-quiet" type="button" data-orbit-open="gaming" aria-label="Open gaming time"><i data-lucide="arrow-up-right" aria-hidden="true"></i></button></section>
+          </div>
+          <aside class="od-day-rail" aria-label="Planned daily timeline">
+            <div class="od-rail-head"><div><h2>Your day</h2><p>Three selected actions</p></div><div class="od-progress"><svg class="od-progress-svg" viewBox="0 0 56 56" role="img" aria-label="Zero of three selected actions complete" data-orbit-progress-label><circle class="od-progress-track" cx="28" cy="28" r="23"></circle><circle class="od-progress-meter" cx="28" cy="28" r="23" stroke-dasharray="144.513" stroke-dashoffset="144.513" data-orbit-progress-meter></circle></svg><span class="od-progress-count"><span><b style="font-weight:400" data-orbit-done>0</b> / 3</span></span></div></div>
+            <ol class="od-timeline">
+              <li><time>10:30</time><div class="od-event"><div><p class="od-static-title">Ease into your day</p><p>Wake, breakfast, a little room</p></div></div></li>
+              <li><time>11:15</time><div class="od-event" data-orbit-row="walk"><div><button class="od-event-title" type="button" data-orbit-open="walk">A walk outside</button><p>30 min · movement</p></div><button class="od-check" type="button" data-orbit-toggle="walk" aria-label="Mark walk done" aria-pressed="false"></button></div></li>
+              <li><time>12:00</time><div class="od-event od-selected" data-orbit-row="script"><div><button class="od-event-title" type="button" data-orbit-open="script">Create your script</button><p>25 min · Reel Lab</p></div><button class="od-check" type="button" data-orbit-toggle="script" aria-label="Mark script done" aria-pressed="false"></button></div></li>
+              <li><time>13:30</time><div class="od-event"><div><p class="od-static-title">Lunch & breathing room</p><p>Leave a little space</p></div></div></li>
+              <li><time>14:15</time><div class="od-event" data-orbit-row="learn"><div><button class="od-event-title" type="button" data-orbit-open="learn">Learn something useful</button><p>20 min · narration exports</p></div><button class="od-check" type="button" data-orbit-toggle="learn" aria-label="Mark learning done" aria-pressed="false"></button></div></li>
+              <li><time>16:30</time><div class="od-event"><div><p class="od-static-title">Your workday</p><p>Until 00:30 · with meal breaks</p></div></div></li>
+              <li><time>00:50</time><div class="od-event"><div><button class="od-event-title" type="button" data-orbit-open="gaming">Gaming, after work</button><p>60 min · personal time</p></div></div></li>
+              <li><time>02:30</time><div class="od-event"><div><button class="od-event-title" type="button" data-orbit-open="sleep">Wind down & sleep</button><p>Next day · eight hours planned</p></div></div></li>
+            </ol>
+            <div class="od-rest-note"><i data-lucide="moon-star" aria-hidden="true"></i><span><strong>Rest has a place here.</strong><br>02:30–10:30 planned sleep</span></div>
+          </aside>
+        </div>
+      </section>
+      <section data-orbit-view="week" aria-label="Weekly plan" hidden><div class="od-view-toolbar"><span class="od-label">A POSSIBLE RHYTHM</span><span style="font-size:12px;color:#a4b3ca">Workdays + room for the weekend</span></div><div class="od-week" data-orbit-week></div><section class="od-week-note" data-orbit-week-note></section></section>
+      <section data-orbit-view="projects" aria-label="Projects" hidden><div class="od-view-toolbar"><div class="od-tabs" data-orbit-project-tabs></div><span class="od-label">ONE NEXT STEP</span></div><div data-orbit-project-view></div></section>
+      <section data-orbit-view="growth" aria-label="Personal growth" hidden>
+        <div class="od-growth"><section class="od-growth-goal"><span class="od-label">YOUR PERSONAL RUNWAY</span><h2 class="od-serif">Give a goal<br>a little shape.</h2><p>Choose what you want to set aside, at your own pace.</p><div class="od-goal-amount" data-orbit-goal-amount>Set your first goal</div><svg class="od-goal-chart" viewBox="0 0 400 34" preserveAspectRatio="none" role="img" aria-label="No savings goal entered" data-orbit-goal-chart><rect x="0" y="15" width="400" height="4" rx="2" fill="#bcc4db24"></rect><rect x="0" y="15" width="0" height="4" rx="2" fill="#d4c8da" data-orbit-goal-fill></rect></svg><p data-orbit-goal-note>No amount or target entered.</p><form class="od-goal-form" data-orbit-goal-form><div class="od-field"><label for="orbit-saved">Amount set aside · ₹</label><input id="orbit-saved" name="saved" type="number" min="0" step="1" placeholder="0" required></div><div class="od-field"><label for="orbit-target">Goal · ₹</label><input id="orbit-target" name="target" type="number" min="1" step="1" placeholder="Your target" required></div><button class="od-button od-primary" type="submit">Set goal</button></form></section><section class="od-career"><span class="od-label">CAREER & CAPABILITY</span><h2 class="od-serif">Build skills<br>that open doors.</h2><p>Move towards solution architecture through a small piece of work you can explain clearly.</p><p>Next step: outline a system you know, including its key decisions.</p><button class="od-button" type="button" data-orbit-open="career">Explore the next step<i data-lucide="arrow-up-right" aria-hidden="true"></i></button></section></div>
+        <section class="od-income"><div><span class="od-label">AN INCOME EXPERIMENT</span><h2 class="od-serif">Find a problem worth solving.</h2><p>Start with one repetitive business task. Map a small demonstration, then find out whether it helps.</p></div><button class="od-button" type="button" data-orbit-project="automation">Automation Studio<i data-lucide="arrow-right" aria-hidden="true"></i></button></section>
+      </section>
+      <section data-orbit-view="ideas" aria-label="Ideas and learning" hidden><form class="od-capture" data-orbit-capture><input name="idea" type="text" maxlength="140" aria-label="Capture an idea" placeholder="Something you want to explore…" required><button class="od-button od-primary" type="submit">Capture</button></form><div class="od-ideas" data-orbit-ideas></div></section>
+      <section data-orbit-view="focus" aria-label="Focus room" hidden><div class="od-focus-room"><div class="od-stars" aria-hidden="true"></div><div class="od-focus-top"><button class="od-button od-quiet" type="button" data-orbit-nav="today"><i data-lucide="arrow-left" aria-hidden="true"></i>Back to your day</button><span class="od-label">ONE THING AT A TIME</span></div><div class="od-focus-layout"><div class="od-focus-content"><span class="od-label">HINGLISH REEL LAB</span><div class="od-focus-title-slot" data-orbit-title-slot></div><div class="od-focus-clock od-serif" data-orbit-timer role="timer" aria-label="Focus time remaining">25:00</div><div class="od-focus-presets" aria-label="Focus duration"><button class="cursor-interaction" type="button" data-orbit-preset="25" aria-pressed="true">25 min</button><button class="cursor-interaction" type="button" data-orbit-preset="50" aria-pressed="false">50 min</button><button class="cursor-interaction" type="button" data-orbit-preset="90" aria-pressed="false">90 min</button></div><div class="od-focus-actions"><button class="od-button od-primary" type="button" data-orbit-run>Start</button><button class="od-button" type="button" data-orbit-reset>Reset</button></div><p class="od-focus-note" data-orbit-focus-note>A small, uninterrupted space for your next step.</p><div class="od-focus-complete"><button class="od-button od-quiet" type="button" data-orbit-toggle="script" data-orbit-focus-done>Mark task done<i data-lucide="check" aria-hidden="true"></i></button></div></div><div class="od-focus-scene-slot" data-orbit-focus-scene-slot></div></div></div></section>
+      <footer class="od-footer"><span>Example data · changes reset when you reload.</span><button class="cursor-interaction" type="button" data-orbit-open-checks><i data-lucide="sliders-horizontal" aria-hidden="true"></i>Preview checks</button></footer>
+      <section class="od-preview-checks" data-orbit-checks hidden aria-label="Prototype rendering checks"><div class="od-checks-head"><h2>Prototype check</h2><button class="od-close" type="button" data-orbit-close-checks aria-label="Close preview checks"><i data-lucide="x" aria-hidden="true"></i></button></div><div class="od-checks-grid"><div><p>Planet rendering</p><strong data-orbit-render-status>Illustrated fallback</strong></div><div><p>Reduced motion</p><strong data-orbit-motion-status>Checking preference</strong></div><div><p>Preview width</p><strong data-orbit-width-status>—</strong></div></div><button class="od-button" type="button" data-orbit-motion-test>Test motion here</button><p class="od-motion-result" data-orbit-motion-result role="status" aria-live="polite">A short sample will appear here.</p><p>Sample from this browser, not a full device benchmark.</p></section>
+    </main>
+  </div>
+  
+  
+</div>
+  <noscript><p class="orbit-noscript">JavaScript is needed for navigation, focus sessions and the interactive planet. This page shows an example plan; no entries are saved.</p></noscript>
+</body>
+</html>
