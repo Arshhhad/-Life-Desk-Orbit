@@ -1,0 +1,7 @@
+{
+  "version": "2.0.0-preview",
+  "application": "Orbit Observatory",
+  "sourceCommit": "f8344348e4e3e8bf62ac5bb6b90bbb6a9501c456",
+  "releaseDate": "2026-12-30",
+  "storage": "browser-local"
+}
