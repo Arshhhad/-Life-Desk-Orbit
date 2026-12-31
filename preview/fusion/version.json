@@ -1,0 +1,8 @@
+{
+  "application": "Orbit Fusion",
+  "version": "3.0.0",
+  "releaseDate": "2026-12-31",
+  "storageSchema": 3,
+  "previewPath": "preview/fusion/",
+  "demoQuery": "?demo=1"
+}
